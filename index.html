@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Website Tutorial Interaktif</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Belajar Bahasa Pemograman Yuk!</h1>
+  </header>
+
+  <main>
+    <section class="card-container">
+      <div class="card" onclick="tampilkanTutorial('html')">
+        <h3>HTML Dasar</h3>
+        <p>Pelajari struktur dasar halaman web dengan HTML.</p>
+      </div>
+      <div class="card" onclick="tampilkanTutorial('css')">
+        <h3>CSS Dasar</h3>
+        <p>Belajar styling halaman web menggunakan CSS.</p>
+      </div>
+      <div class="card" onclick="tampilkanTutorial('js')">
+        <h3>JavaScript Dasar</h3>
+        <p>Pelajari logika dan interaksi dengan JavaScript.</p>
+      </div>
+
+      <div class="card" onclick="tampilkanTutorial('laravel')">
+        <h3>Laravel</h3>
+        <p>Pelajari logika dan interaksi dengan Laravel.</p>
+      </div>
+    </section>
+
+    <section id="konten-tutorial">
+      <h2 id="judul-tutorial">Klik salah satu tutorial di atas</h2>
+      <div id="isi-tutorial"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
